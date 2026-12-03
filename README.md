@@ -1,38 +1,38 @@
 <h1 align="center">
-  Hi there <img src="https://github.com/WMUStudent21/WMUStudent21/blob/main/wave.gif" title="Easter egg absent." height="30"/> <br>
+  Hi there <img src="wave.gif" title="Easter egg absent." height="30"/> <br>
 </h1>
 
 <div align="center">
   <a href="https://wmustudent21.github.io/">
-    <img src="https://github.com/WMUStudent21/WMUStudent21/blob/output/github-snake.svg" title="Easter egg present."/>
+    <img src="https://raw.githubusercontent.com/WMUStudent21/WMUStudent21/output/github-contribution-grid-snake.svg" title="Easter egg present."/>
   </a>
 </div>
 
-<!-- [![Easter Egg](https://github.com/WMUStudent21/WMUStudent21/blob/output/github-snake.svg)](https://wmustudent21.github.io/) -->
-
 <p align="center">
-  I'm Michael, a CS & Stats undergrad.&nbsp;
+  I'm Michael, an Enterprise Programmer/Analyst at Kalamazoo College with a B.S. in Computer Science &amp; Statistics from WMU.&nbsp;
 <a href="https://www.linkedin.com/in/michael-loh-9b76b4114/">
   <img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white" alt="LinkedIn Badge"/>
 </a> 
   <br> 
-  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" title="Easter egg absent." alt="Python" height="20"/>&nbsp; 
-    I’m currently a Research Assistant for NSF REU Grant # 2320951. 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" title="Easter egg absent." alt="Python" height="20"/>&nbsp; 
+    Previously a Research Assistant for NSF REU Grant # 2320951. 
 </p>
  
 ---
 
 <h3 align="center"> Technologies: </h3>
 <div align="center">
-  <img src="https://github.com/devicons/devicon/blob/master/icons/r/r-original.svg" title="Easter egg absent." width="30" height="30"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="Easter egg absent." width="30" height="30"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-plain-wordmark.svg" title="Easter egg absent." width="30" height="30"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/c/c-plain.svg" title="Easter egg absent." width="30" height="30"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-plain.svg" title="PostEaster egg absent.greSQL" width="30" height="30"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/azure/azure-original-wordmark.svg" title="Easter egg absent." width="30" height="30"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-plain.svg" title="Easter egg absent." width="30" height="30"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/zig/zig-original.svg" title="Easter egg absent." width="30" height="30"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/matlab/matlab-original.svg" title="Easter egg absent." width="30" height="30"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" title="Easter egg absent." width="30" height="30"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" title="Easter egg absent." width="30" height="30"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-plain-wordmark.svg" title="Easter egg absent." width="30" height="30"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" title="Easter egg absent." width="30" height="30"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-plain.svg" title="Easter egg absent." width="30" height="30"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original-wordmark.svg" title="Easter egg absent." width="30" height="30"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" title="Easter egg absent." width="30" height="30"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain.svg" title="Easter egg absent." width="30" height="30"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitlab/gitlab-original.svg" title="Easter egg absent." width="30" height="30"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zig/zig-original.svg" title="Easter egg absent." width="30" height="30"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matlab/matlab-original.svg" title="Easter egg absent." width="30" height="30"/>&nbsp;
 </div>
 <!--
 **WMUStudent21/WMUStudent21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
